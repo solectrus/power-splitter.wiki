@@ -1,1 +1,4 @@
-Welcome to the power-splitter wiki!
+# Technische Dokumentation
+
+- [[Verwendung für SOLECTRUS|Verwendungszweck]]
+- [[Konfiguration über Umgebungsvariablen|Konfiguration]]
