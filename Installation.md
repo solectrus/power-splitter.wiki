@@ -28,7 +28,7 @@ Zunächst ein paar wichtige Hinweise:
 
    Üblicherweise gibt es weitere Sensoren in der `.env`, die sind für den Power-Splitter aber nicht relevant.
 
-3. Stelle sicher, dass Du Version `0.16.0` oder neuer von SOLECTRUS verwendest.
+3. Stelle sicher, dass du Version `0.16.0` oder neuer von SOLECTRUS verwendest.
 
 4. Jetzt kommt der wichtigste Punkt: Bearbeite die `docker-compose.yml` (oder `compose.yml`) und ergänze den Power-Splitter als zusätzlichen Service. Achte unbedingt (!) auf die richtige Einrückung mit Leerzeichen.
 
