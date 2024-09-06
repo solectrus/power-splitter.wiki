@@ -24,6 +24,8 @@ Zunächst ein paar wichtige Hinweise:
    - `INFLUX_SENSOR_HOUSE_POWER`
    - `INFLUX_SENSOR_WALLBOX_POWER` und/oder `INFLUX_SENSOR_HEATPUMP_POWER`
 
+   Mehr [Infos zur Konfiguration](https://github.com/solectrus/power-splitter/wiki/Konfiguration) finden sich in einem separaten Artikel.
+
    Üblicherweise gibt es weitere Sensoren in der `.env`, die sind für den Power-Splitter aber nicht relevant.
 
 3. Stelle sicher, dass Du Version `0.16.0` oder neuer von SOLECTRUS verwendest.
