@@ -1,4 +1,4 @@
 # Technische Dokumentation
 
-- [[Verwendung für SOLECTRUS|Verwendungszweck]]
+- [[Verwendung für SOLECTRUS|Installation]]
 - [[Konfiguration über Umgebungsvariablen|Konfiguration]]
